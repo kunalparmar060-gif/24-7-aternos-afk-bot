@@ -30,11 +30,6 @@
       "enabled": true,
       "repeat": true,
       "repeat-delay": 120,
-      "messages": [
-        "I'm afk bot",
-        "kunal made me",
-        "alvin and ashvin are gud"
-      ]
     },
     "chat-log": true,
     "auto-reconnect": true,
